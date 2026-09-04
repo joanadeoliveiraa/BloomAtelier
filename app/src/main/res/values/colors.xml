@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        ==========================================================
+        BLOOM ATELIER - PALETA DE CORES
+        ==========================================================
+        Estas cores definem a identidade visual da aplicação.
+        Foram escolhidas para transmitir elegância, delicadeza
+        e um ambiente natural inspirado num atelier floral.
+    -->
+
+    <!-- Cor principal -->
+    <color name="primary_green">#7A9E7E</color>
+
+    <!-- Rosa blush -->
+    <color name="blush_pink">#F7C6C7</color>
+
+    <!-- Bege claro -->
+    <color name="light_beige">#F0E7DA</color>
+
+    <!-- Bege escuro -->
+    <color name="dark_beige">#E6D9C4</color>
+
+    <!-- Branco -->
+    <color name="white">#FFFFFF</color>
+
+    <!-- Texto principal -->
+    <color name="text_primary">#3F4A42</color>
+
+    <!-- Texto secundário -->
+    <color name="text_secondary">#7E7E7E</color>
+
+    <!-- Fundo principal -->
+    <color name="background">#FCFBF8</color>
+
+    <!-- Cards -->
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Stock baixo -->
+    <color name="stock_low">#A9783F</color>
+
+    <!-- Erro -->
+    <color name="error">#C94C4C</color>
+
+    <!-- Preto (compatibilidade Android) -->
+    <color name="black">#000000</color>
+
+    <!-- Cores dos acessos rápidos -->
+    <color name="acesso_rapido_background">#FFFFFF</color>
+    <color name="acesso_rapido_text">#3F4A42</color>
+    <color name="acesso_rapido_secondary">#7E7E7E</color>
+
+</resources>

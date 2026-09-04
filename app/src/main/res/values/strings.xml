@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ==========================================================
+         BLOOM ATELIER
+         Strings utilizadas em toda a aplicação.
+         Centralizar os textos facilita a manutenção, tradução
+         e segue as boas práticas do desenvolvimento Android.
+         ========================================================== -->
+
+    <!-- Nome da aplicação -->
+    <string name="app_name">Bloom Atelier</string>
+
+    <!-- Splash Screen -->
+    <string name="slogan">Where every flower blooms</string>
+    <string name="subtitle">Floral Inventory Management</string>
+
+    <!-- Login -->
+    <string name="welcome">Bem-vinda de volta!</string>
+    <string name="login_message">Faça login para continuar.</string>
+    <string name="username">Utilizador</string>
+    <string name="password">Palavra-passe</string>
+    <string name="login">Entrar</string>
+    <string name="logout">Terminar sessão</string>
+
+    <!-- Menu Principal -->
+    <string name="register_product">Registar Produto</string>
+    <string name="view_stock">Consultar Stock</string>
+    <string name="categories">Categorias</string>
+
+    <!-- Produto -->
+    <string name="product_name">Nome do Produto</string>
+    <string name="category">Categoria</string>
+    <string name="stock_quantity">Quantidade em Stock</string>
+    <string name="price">Preço (€)</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Categorias -->
+    <string name="flowers">Flores</string>
+    <string name="plants">Plantas</string>
+    <string name="vases">Vasos</string>
+    <string name="accessories">Acessórios Florais</string>
+    <string name="decoration">Decoração</string>
+
+</resources>
